@@ -1,3 +1,5 @@
+
+
 <!--
  * @Author: basd1995
  * @Date: 2022-06-20 23:03:54
@@ -38,6 +40,7 @@ run it.
 
 ```bash
 pnpm i # If you don't have pnpm installed, run: npm install -g pnpm
+pnpm dev
 ```
 
 
